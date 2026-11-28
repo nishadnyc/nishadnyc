@@ -1,6 +1,6 @@
 <div align="center">
 
-![GitHub Stats](https://nishadnyc-github-stats.vercel.app/api/card?username=NishadNYC&size=lg&accent=%237943cb&bg=%2316172d&hide=streak%2Cfollowers)
+![GitHub Stats](https://nishadnyc-github-stats.vercel.app/api/card?username=NishadNYC&size=lg&accent=%237943cb&bg=%2316172d&hide=streak%2Cfollowers&v=1)
 
 </div>
 
