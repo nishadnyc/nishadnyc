@@ -1,7 +1,7 @@
 <div align="center">
-
+ <a href="https://nishadnyc-github-stats.vercel.app/">
 ![GitHub Stats](https://nishadnyc-github-stats.vercel.app/api/card?size=md&accent=%233920b6&bg=%231a1b27&hide=followers%2Cvisitors_today)
-
+ </a>
 </div>
 
 ---
