@@ -7,12 +7,4 @@
 ---
 
 
-<p align="left">
-  <a href="https://github.com/nishadnyc">
-    <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
-
 ---
-
-I'm from New York. I come up with ideas, build them, and put them out there for people to use.
