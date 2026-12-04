@@ -6,13 +6,8 @@
 
 ---
 
-# Hi, I'm Nishad 👋
-#### 🎯 Software Developer • Open-Source Enthusiast • Builder
 
 <p align="left">
-  <a href="https://nishad.top">
-    <img src="https://img.shields.io/badge/Website-Visit%20Portfolio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio Website" />
-  </a>
   <a href="https://github.com/nishadnyc">
     <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
